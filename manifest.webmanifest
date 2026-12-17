@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "NCAT Connect",
+  "short_name": "NCAT Connect",
+  "description": "One campus. One community. The NCAT Zaria student community.",
+  "lang": "en-NG",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#102B46",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
